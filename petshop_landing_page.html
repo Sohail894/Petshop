@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NYC Pet Haven - Pet Shop in New York</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1, h2, h3 {
+            margin-bottom: 10px;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #ff6b35;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background: #e85c2c;
+        }
+        .hero {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 120px 20px;
+        }
+        .services, .products, .testimonials, .contact {
+            text-align: center;
+        }
+        .service-boxes, .product-grid, .testimonial-boxes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .service-box, .product, .testimonial {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+        }
+        form {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+        input, textarea {
+            width: 100%;
+            margin: 10px 0 20px;
+            padding: 12px;
+            font-size: 1rem;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+        textarea {
+            height: 130px;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero">
+        <h1>NYC Pet Haven</h1>
+        <p>Your trusted Pet Shop in New York — where pets get love, care, and style.</p>
+        <a href="#services" class="btn">Explore Services</a>
+    </section>
+
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+        <p>Premium care for your four-legged family members.</p>
+
+        <div class="service-boxes">
+            <div class="service-box">
+                <h3>Grooming</h3>
+                <p>Professional grooming with gentle handling and stylish cuts.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Training</h3>
+                <p>Positive training methods for obedient and confident pets.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Pet Daycare</h3>
+                <p>Safe, playful, and supervised daycare for your pets.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <h2>Popular Products</h2>
+        <p>Top picks loved by New York’s pets.</p>
+
+        <div class="product-grid">
+            <div class="product">
+                <h3>Organic Dog Food</h3>
+                <p>Nutritious & vet-approved for healthy growth.</p>
+            </div>
+
+            <div class="product">
+                <h3>Cat Treats</h3>
+                <p>Crunchy, tasty, and all-natural ingredients.</p>
+            </div>
+
+            <div class="product">
+                <h3>Chew Toys</h3>
+                <p>Durable toys for active and energetic pets.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <h2>What Our Customers Say</h2>
+
+        <div class="testimonial-boxes">
+            <div class="testimonial">
+                <p>“Best grooming in NYC! My dog looks amazing every time.”</p>
+                <strong>- Sarah M.</strong>
+            </div>
+
+            <div class="testimonial">
+                <p>“Great products and friendly staff. Highly recommended!”</p>
+                <strong>- Jason L.</strong>
+            </div>
+
+            <div class="testimonial">
+                <p>“Finally a pet shop that actually cares. Love this place!”</p>
+                <strong>- Aisha K.</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Contact Us</h2>
+        <p>Have questions? Send us a message!</p>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+</body>
+</html>
